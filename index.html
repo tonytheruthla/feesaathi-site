@@ -238,6 +238,16 @@ footer a:hover{color:#6ee7b7}
 .social a:hover{color:#6ee7b7;border-color:rgba(110,231,183,.4)}
 .social svg{width:18px;height:18px}
 
+/* free tools band */
+.ft{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;text-align:left}
+.ft a{display:block;padding:22px 22px 20px;border-radius:18px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .18s,box-shadow .18s,border-color .18s}
+.ft a:hover{transform:translateY(-3px);border-color:rgba(5,150,105,.4);box-shadow:0 16px 34px -18px rgba(11,23,18,.28)}
+.ft b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:19px;letter-spacing:-.02em}
+.ft span{display:block;margin-top:6px;font-size:14.5px;line-height:1.5;color:var(--mut)}
+.ft i{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--emd)}
+.ftall{display:inline-block;margin-top:26px;font-weight:700;font-size:15.5px;color:var(--emd);text-decoration:none;border-bottom:2px solid rgba(5,150,105,.3);padding-bottom:2px}
+.ftall:hover{border-color:var(--em)}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
 .rv.seen{opacity:1;transform:none}
@@ -246,7 +256,8 @@ footer a:hover{color:#6ee7b7}
  .hero .wrap{grid-template-columns:1fr;gap:40px;padding:46px 22px 56px;text-align:center}
  .sub,.note{margin-left:auto;margin-right:auto}
  .ctas,.note{justify-content:center}
- .nav a:not(.btn){display:none}
+ .nav a:not(.btn):not(.m){display:none}
+ .nav{gap:16px}
  .fx{grid-template-columns:1fr;gap:34px}
  .fx .stage{order:-1}
  .parents .in{grid-template-columns:1fr}
@@ -257,11 +268,13 @@ footer a:hover{color:#6ee7b7}
  .tab{text-align:left}
  .parents{padding:40px 26px;border-radius:24px;text-align:left}
 }
+@media (max-width:400px){.logo{font-size:20px;gap:7px}.nav{gap:12px}.nav a.btn-sm{padding:9px 15px}}
 @media (max-width:560px){
  .strip .wrap{grid-template-columns:1fr;gap:16px;padding:24px 22px}
  .stat{display:flex;align-items:baseline;justify-content:center;gap:10px}
  .stat b{font-size:24px}
  .phone,.fx .phone{width:min(294px,86vw)}
+ .ft{grid-template-columns:1fr}
  details p{padding-left:20px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.msg{opacity:1;transform:none}.row{opacity:1;transform:none}}
@@ -278,8 +291,8 @@ footer a:hover{color:#6ee7b7}
 <a href="/guides">Guides</a>
 <a href="/tools">Free tools</a>
 <a href="#faq">FAQ</a>
-<a href="https://app.feesaathi.com/login">Login</a>
-<a class="btn btn-sm" href="https://app.feesaathi.com/register">Start free</a>
+<a class="m" href="https://app.feesaathi.com/login">Login</a>
+<a class="btn btn-sm" href="https://app.feesaathi.com/register?src=home">Start free</a>
 </nav>
 </div>
 </header>
@@ -291,7 +304,7 @@ footer a:hover{color:#6ee7b7}
 <h1 class="d">Padhao aap.<br><em>Fees laayega FeeSaathi.</em></h1>
 <p class="sub">One tap. Every parent gets a WhatsApp fee reminder with a pay link.</p>
 <div class="ctas">
-<a class="btn btn-lg" href="https://app.feesaathi.com/register">Start free</a>
+<a class="btn btn-lg" href="https://app.feesaathi.com/register?src=home">Start free</a>
 <a class="btn btn-ghost" href="#how">See how it works</a>
 </div>
 <p class="note">
@@ -445,6 +458,22 @@ footer a:hover{color:#6ee7b7}
 </div>
 </section>
 
+<section class="sec" id="free-tools">
+<div class="wrap">
+<div class="rv" style="text-align:center">
+<span class="eyebrow">Free tools</span>
+<h2 class="d">Abhi sign up nahi karna? <em>Pehle ek receipt banao.</em></h2>
+<p class="lead" style="margin-left:auto;margin-right:auto">12 free tools for tutors. No sign-up, nothing stored. Make it, send it on WhatsApp.</p>
+</div>
+<div class="ft rv">
+<a href="/fee-receipt-generator"><b>Fee receipt</b><span>A paid receipt as an image or PDF, ready for the parent.</span><i>Make a receipt →</i></a>
+<a href="/upi-qr-poster"><b>UPI QR poster</b><span>A printable QR that takes fees straight to your own UPI ID.</span><i>Make a poster →</i></a>
+<a href="/fee-reminder-generator"><b>Fee reminder message</b><span>A polite reminder in Hinglish or English, in your name.</span><i>Write a reminder →</i></a>
+</div>
+<div class="rv" style="text-align:center"><a class="ftall" href="/tools">See all the free tools</a></div>
+</div>
+</section>
+
 <section class="sec" style="padding-top:0">
 <div class="wrap">
 <div class="parents rv">
@@ -453,7 +482,7 @@ footer a:hover{color:#6ee7b7}
 <span class="eyebrow">Coming next</span>
 <h2 class="d">Naya sheher. Naya school.<br>"Koi achha teacher pata hai?"</h2>
 <p>Parents ask that in every society group, every week. The FeeSaathi tutor directory will answer it: rated tutors nearby, fees and subjects up front, one WhatsApp tap away. Delhi NCR first, and profiles are being claimed now.</p>
-<a class="btn btn-lg" href="https://app.feesaathi.com/register">Claim your area, free</a>
+<a class="btn btn-lg" href="https://app.feesaathi.com/register?src=home">Claim your area, free</a>
 <p class="pnote">Parents: nothing to install, ever. Your child's receipts, attendance and class notes already arrive on WhatsApp.</p>
 </div>
 <div class="srch">
@@ -488,7 +517,7 @@ footer a:hover{color:#6ee7b7}
 <div class="wrap">
 <h2 class="d rv">Fees time pe aati hai?<br><em>Matlab FeeSaathi hai.</em></h2>
 <div class="rv">
-<a class="btn btn-lg" href="https://app.feesaathi.com/register">Start free</a>
+<a class="btn btn-lg" href="https://app.feesaathi.com/register?src=home">Start free</a>
 <p class="note">
 <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free for your first 10 students</span>
 <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Set up tonight, in ten minutes</span>
