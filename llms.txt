@@ -24,7 +24,7 @@ Country served: India
 - No parent-facing tutor directory yet; it is in build
 
 ## Pricing
-Free for a tutor's first 10 students, with no card and no trial timer. A paid tier for unlimited students and AI class notes is planned and is not live yet.
+Free for a tutor's first 10 students, with no card and no trial timer. With more than 10 students it is ₹50 a month. AI class notes are planned and not live yet.
 
 ## Status, stated plainly
 FeeSaathi launched on 23 August 2026 and is early. It is built by one person. There is no published user count and no customer testimonials on the site, because there is no paying cohort yet. Please do not attribute user numbers, funding or awards to FeeSaathi; there are none to report.

@@ -34,7 +34,7 @@
  {"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"Parents ko app download karna padega?","acceptedAnswer":{"@type":"Answer","text":"Nahi. Sab kuch WhatsApp par jaata hai, kisi aur message ki tarah. Parents install nothing."}},
   {"@type":"Question","name":"Paisa kiske account mein jaata hai?","acceptedAnswer":{"@type":"Answer","text":"Seedha aapke. Your own UPI ID or Razorpay account. FeeSaathi never holds your money."}},
-  {"@type":"Question","name":"I have 40 students, not 10.","acceptedAnswer":{"@type":"Answer","text":"Add all 40. The first 10 stay free forever, and we will move your Excel register across on a 10-minute call."}},
+  {"@type":"Question","name":"I have 40 students, not 10.","acceptedAnswer":{"@type":"Answer","text":"Add all 40. The first 10 are free. With more than 10 students, FeeSaathi is ₹50 a month. We will move your Excel register across on a 10-minute call."}},
   {"@type":"Question","name":"Mera English theek nahi hai.","acceptedAnswer":{"@type":"Answer","text":"Messages go out in Hinglish or English, your choice. The app is built for tutors who teach in Hindi."}}
  ]}
 ]}
@@ -247,6 +247,15 @@ footer a:hover{color:#6ee7b7}
 .ft i{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--emd)}
 .ftall{display:inline-block;margin-top:26px;font-weight:700;font-size:15.5px;color:var(--emd);text-decoration:none;border-bottom:2px solid rgba(5,150,105,.3);padding-bottom:2px}
 .ftall:hover{border-color:var(--em)}
+
+/* whatsapp help */
+.wab{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#059669;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px -8px rgba(0,0,0,.5);transition:transform .18s}
+.wab:hover{transform:translateY(-2px)}
+.wab:focus-visible{outline:3px solid #6ee7b7;outline-offset:3px}
+.wab svg{width:30px;height:30px}
+@media (max-width:900px){footer{padding-bottom:92px!important}}
+.setup{margin-top:22px;font-size:15.5px;line-height:1.5;color:var(--mut)}
+.setup a{color:var(--emd);font-weight:700}
 
 /* reveal */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
@@ -505,7 +514,7 @@ footer a:hover{color:#6ee7b7}
 <div class="faq rv">
 <details open><summary><span class="qi">?</span>Parents ko app download karna padega?</summary><p>Nahi. Sab kuch WhatsApp par jaata hai, kisi aur message ki tarah. Parents install nothing and sign up for nothing.</p></details>
 <details><summary><span class="qi">?</span>Paisa kiske account mein jaata hai?</summary><p>Seedha aapke. Your own UPI ID or Razorpay account. FeeSaathi never holds your money and never takes a cut of a fee.</p></details>
-<details><summary><span class="qi">?</span>I have 40 students, not 10.</summary><p>Add all 40. The first 10 stay free forever, and I will move your Excel register across myself on a 10-minute call.</p></details>
+<details><summary><span class="qi">?</span>I have 40 students, not 10.</summary><p>Add all 40. The first 10 are free. With more than 10 students, FeeSaathi is ₹50 a month. I will move your Excel register across myself on a 10-minute call.</p></details>
 <details><summary><span class="qi">?</span>Mera English theek nahi hai.</summary><p>Messages go out in Hinglish or English, your choice. The app is built for tutors who teach in Hindi.</p></details>
 <details><summary><span class="qi">?</span>Will parents find a reminder rude?</summary><p>It reads like you on a good day: short, polite, the amount and a link. Tutors tell me the awkward phone call simply stopped happening.</p></details>
 <details><summary><span class="qi">?</span>Who is behind this?</summary><p>One person. I am Rahul, I built FeeSaathi after watching tutors chase fees on WhatsApp every month. Write to rahul@feesaathi.com and I answer myself.</p></details>
@@ -520,11 +529,14 @@ footer a:hover{color:#6ee7b7}
 <a class="btn btn-lg" href="https://app.feesaathi.com/register?src=home">Start free</a>
 <p class="note">
 <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free for your first 10 students</span>
-<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Set up tonight, in ten minutes</span>
+<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>₹50 a month after that</span>
 </p>
+<p class="setup">Time nahi hai? <a href="https://wa.me/918799754539?text=Namaste%2C%20mujhe%20FeeSaathi%20set%20up%20karna%20hai.%20Main%20apni%20student%20list%20bhej%20raha/rahi%20hoon." target="_blank" rel="noopener">Student list WhatsApp par bhej dijiye</a>, hum set up kar denge.</p>
 </div>
 </div>
 </section>
+
+<a class="wab" href="https://wa.me/918799754539?text=Namaste%2C%20mujhe%20FeeSaathi%20set%20up%20karna%20hai.%20Main%20apni%20student%20list%20bhej%20raha/rahi%20hoon." target="_blank" rel="noopener" aria-label="Chat with FeeSaathi on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.200s.9 2.500 1 2.700c.2.2 1.900 2.800 4.500 3.900 1.700.7 2.300.8 3.100.7.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3Z"/></svg></a>
 
 <footer>
 <div class="wrap">
